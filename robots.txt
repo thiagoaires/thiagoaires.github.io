@@ -1,0 +1,7 @@
+# Prévia do site Elas Merecem um Dia Rosa (repositório thiagoaires/umdiarosa).
+# As páginas em /umdiarosa/ têm <meta name="robots" content="noindex, noimageindex">
+# e precisam continuar acessíveis para os buscadores lerem esse aviso.
+# Aqui só se bloqueiam as fotos e arquivos, para não irem parar na busca de imagens.
+# Tirar esta regra quando o site passar para o domínio umdiarosa.com.br.
+User-agent: *
+Disallow: /umdiarosa/assets/
